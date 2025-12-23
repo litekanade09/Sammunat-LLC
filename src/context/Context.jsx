@@ -1,8 +1,8 @@
-import React, { createContext, useContext } from "react";
+import { createContext, useContext } from "react";
 
-const BlogContext = createContext();
+export const BlogContext = createContext();
 
-const BlogData = [
+export const BlogData = [
   {
     id: 1,
     img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlKDBsPh2RqlSHBSAy8XgI8FgJpXHGQ7yEZA&s",
@@ -40,14 +40,6 @@ const BlogData = [
   },
 ];
 
-
-export const BlogProvider = ({ children }) => {
-  return (
-    <BlogContext.Provider value={BlogData}>
-      {children}
-    </BlogContext.Provider>
-  );
-};
 
 export const useBlogData = () => {
   return useContext(BlogContext);

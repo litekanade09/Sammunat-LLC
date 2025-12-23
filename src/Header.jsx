@@ -1,4 +1,4 @@
-import React, { useEffect, useRef, useState } from "react";
+import React, { useRef, useState } from "react";
 import "./index.css";
 import logo from "./assets/logo.png";
 import ServiceHead from "./components/service/ServiceHead";
@@ -150,19 +150,6 @@ const Header = () => {
       setIsServiceOpen(false);
     }
   };
-
-  const blogList = useRef();
-  const [blogToggle, setblogToggle] = useState(false);
-  
-  let blogClick = ()=>{
-    let blog = !blogToggle;
-    setblogToggle(blog)
-    if (blog) {
-      blogList.current.style.height = "fit-content";
-    } else {
-      blogList.current.style.height = "0px";
-    }
-  }
 
   let deskBlog = useRef();
   let [DeskBlogToggle, setDeskBlogToggle] = useState(false);

@@ -30,7 +30,6 @@ import data6 from "../../assets/data6.png";
 import data7 from "../../assets/data7.png";
 import data8 from "../../assets/data8.png";
 import data9 from "../../assets/data9.png";
-import data10 from "../../assets/data10.png";
 // Backend Icons
 import back from "../../assets/back.png";
 import back1 from "../../assets/back1.png";

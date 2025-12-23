@@ -3,7 +3,7 @@ import Home from './Home'
 import About from './pages/about/About'
 import ScrollToTop from "./ScrollToTop"; 
 import { createBrowserRouter ,RouterProvider} from 'react-router-dom'
-import { BlogProvider } from './context/Context'
+import { BlogProvider } from './context/BlogProvider'
 import Blogs from './pages/Blog/Blogs'
 const App = () => {
   const router = createBrowserRouter([
@@ -39,5 +39,4 @@ const App = () => {
 }
 
 export default App
-
 
